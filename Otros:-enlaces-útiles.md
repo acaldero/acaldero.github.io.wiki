@@ -1,9 +1,4 @@
 
-## Novedades 
-
-* Master [[http://magsi.arcos.inf.uc3m.es/|MAGSI]]
-
-
 ## UC3M  
 
 * Biblioteca
@@ -116,8 +111,9 @@
 
 ## Docencia  
 
-* [[http://72.14.221.104/search?q=cache:nYXZ5dxLIvgJ:di002.edv.uniovi.es/~cernuda/noprog.html+C%C3%B3mo+NO+realizar +una+pr%C3%A1ctica+de+programaci%C3%B3n&hl=en&gl=uk&ct=clnk&cd=1|Cómo NO realizar una práctica de programación]]  
-* [[http://www.cs.wisc.edu/~larus/spim.html|Página oficial de SPIM]]
-* [[http://www.die.udec.cl/~arqcomp/apuntes.html|Universidad de Concepción (Chile), Arquitectura de Computadores]]
-* [[http://eupt2.unizar.es/asignaturas/ittse/fundamentos_y_arquitectura_de_computadores/alumnos.html|Escuela  Universitaria Politécnica de Teruel, ITTSE]]
+* [Master MAGSI](http://magsi.arcos.inf.uc3m.es/)
+* [Cómo NO realizar una práctica de programación](http://72.14.221.104/search?q=cache:nYXZ5dxLIvgJ:di002.edv.uniovi.es/~cernuda/noprog.html+C%C3%B3mo+NO+realizar +una+pr%C3%A1ctica+de+programaci%C3%B3n&hl=en&gl=uk&ct=clnk&cd=1)
+* [Página oficial de SPIM](http://www.cs.wisc.edu/~larus/spim.html)
+* [Universidad de Concepción (Chile), Arquitectura de Computadores](http://www.die.udec.cl/~arqcomp/apuntes.html)
+* [Escuela  Universitaria Politécnica de Teruel, ITTSE](http://eupt2.unizar.es/asignaturas/ittse/fundamentos_y_arquitectura_de_computadores/alumnos.html)
 
