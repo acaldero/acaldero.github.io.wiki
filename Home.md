@@ -35,25 +35,25 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * 0 - Presentación de la asignatura
         * {{:teach:grado-dso:l0-presentacion-v4d.pdf|}}
       * 1 - Introducción
-        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-1introduccionv3b|clases-1-introduccion-v3b}}
+        * [clases-1-introduccion-v3b](http://es.slideshare.net/AlejandroCalderonMat/clases-1introduccionv3b)
       * 2 - Aspectos principales del funcionamiento de un sistema operativo
-        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-2funcionamientov2d|clases-2-funcionamiento-v2d}}
+        * [clases-2-funcionamiento-v2d](http://es.slideshare.net/AlejandroCalderonMat/clases-2funcionamientov2d)
       * 3 - Procesos, hilos y planificación
         * {{:teach:grado-dso:clases-3-procesos-v2c.pdf|}}
       * 4 - Drivers y servicios ampliados
-        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-3drv-sav4b|clases-3-drv-sa-v4b}}
+        * [clases-3-drv-sa-v4b](http://es.slideshare.net/AlejandroCalderonMat/clases-3drv-sav4b)
       * 5 - Sistemas de ficheros
-        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-4asf-introduccionv4d|clases-4a-sf-introduccion-v4d}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-4bsf-agfv5c|clases-4b-sf-agf-v5c}}
+        * [clases-4a-sf-introduccion-v4d](http://es.slideshare.net/AlejandroCalderonMat/clases-4asf-introduccionv4d)
+        * [clases-4b-sf-agf-v5c](http://es.slideshare.net/AlejandroCalderonMat/clases-4bsf-agfv5c)
       * 6 - Gestión de memoria
-        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-5amemoria-introduccionv2g|clases-5a-memoria-introduccion-v2g}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-5bmemoria-agfv3h|clases-5b-memoria-agf-v3h}}
+        * [clases-5a-memoria-introduccion-v2g](http://es.slideshare.net/AlejandroCalderonMat/clases-5amemoria-introduccionv2g)
+        * [clases-5b-memoria-agf-v3h](http://es.slideshare.net/AlejandroCalderonMat/clases-5bmemoria-agfv3h)
     * Slides:
       * 5 - File systems
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-systems-v4a|l5-introduction-to-file-systems-v4a}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-system-design-v4a|l5-introduction-to-file-system-design-v4a}}
+        * [l5-introduction-to-file-systems-v4a](http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-systems-v4a)
+        * [l5-introduction-to-file-system-design-v4a](http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-system-design-v4a)
       * 6 - Memory management
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l6a-introduction-to-memory-management-v2f|l6a-introduction-to-memory-management-v2f}}
+        * [l6a-introduction-to-memory-management-v2f](http://es.slideshare.net/AlejandroCalderonMat/l6a-introduction-to-memory-management-v2f)
 
   * [Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infoso/)
     * Transparencias:
@@ -67,7 +67,7 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * Sesión 10 - Procesos
         * {{:teach:grado-so:clase_10-v1c.pdf|}}
       * Sesión 12 - Tuberías
-        * {{http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c|ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c}}
+        * [ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c](http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c)
       * Sesión 26 - Shell-scripts
         * {{:teach:grado-so:clase_13-v1c.pdf|}}
       * Sesiones 23,25,27 y 28 - Sistema de ficheros
@@ -78,22 +78,22 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~infoec/)
     * Transparencias:
       * 1 - Introducción a los computadores
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t1-introduccionv3e-62505317|t1-introduccion-v3e}}
+        * [t1-introduccion-v3e](http://es.slideshare.net/AlejandroCalderonMat/t1-introduccionv3e-62505317)
       * 2 - Representación de la información
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t2-representacionv4c|t2-representacion-v4c}}
+        * [t2-representacion-v4c](http://es.slideshare.net/AlejandroCalderonMat/t2-representacionv4c)
       * 3 - Fundamentos de la programación en ensamblador
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iv1f-62505340|t3-ensamblador-i-v1f}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiv1d|t3-ensamblador-ii-v1d}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiiv1d|t3-ensamblador-iii-v1d}}
+        * [t3-ensamblador-i-v1f](http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iv1f-62505340)
+        * [t3-ensamblador-ii-v1d](http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiv1d)
+        * [t3-ensamblador-iii-v1d](http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiiv1d)
       * 4 - El procesador
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iv3d-62505517|t4-procesador-i-v3d}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iiv3c|t4-procesador-ii-v3c}}
+        * [t4-procesador-i-v3d](http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iv3d-62505517)
+        * [t4-procesador-ii-v3c](http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iiv3c)
       * 5 - Jerarquía de memoria
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iintrov4a|t5-memoria-ii-ntro-v4a}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iicachev4a|t5-memoria-ii-cache-v4a}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iiivirtualv4c|t5-memoria-iii-virtual-v4c}}
+        * [t5-memoria-ii-ntro-v4a](http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iintrov4a)
+        * [t5-memoria-ii-cache-v4a](http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iicachev4a)
+        * [t5-memoria-iii-virtual-v4c](http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iiivirtualv4c)
       * 6 - Técnicas de E/S y dispositivos periféricos
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t6-eysv2c|t6-eys-v2c}}
+        * [t6-eys-v2c](http://es.slideshare.net/AlejandroCalderonMat/t6-eysv2c)
 
 * Máster en Ciencia y Tecnología Informática:
   * [Diseño de sistemas distribuidos](http://arcos.inf.uc3m.es/~dsd/)
@@ -101,8 +101,8 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * 2 - Sistemas de altas prestaciones en entornos distribuidos
         * {{:teach:mcti-dsd:mcti-dsd-hpc-v8d.pdf|}}
       * 3 - Sistemas de almacenamiento escalables
-        * {{http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b|}}
+        * [mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c](http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c)
+        * (mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b)[http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b)
 
 * Métodos Analíticos para Datos Masivos: Big Data / Master in Big Data Analytics:
   * [Fundamentals of Big Data Software and Hardware Technologies](http://arcos.inf.uc3m.es/~dsd/)
@@ -125,26 +125,26 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * 0 - Presentación
         * {{:teach:ii-dad:l0-presentacion-v1c.pdf|}}
       * 1 - Introducción
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l1-introduccionv1a|l1-introduccion-v1a}}
+        * [l1-introduccion-v1a](http://es.slideshare.net/AlejandroCalderonMat/l1-introduccionv1a)
       * 2 - Desarrollo de aplicaciones distribuidas en Java
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l2-paso-demensajesenjavav1b-62505552|l2-paso-demensajesenjava-v1b}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l3-cliente-servidorenjavav1b|l3-cliente-servidorenjava-v1b}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l4-rmi-enjavav1a|l4-rmi-enjava-v1a}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-rmi-callbackv1b|l5-rmi-callback-v1b}}
+        * [l2-paso-demensajesenjava-v1b](http://es.slideshare.net/AlejandroCalderonMat/l2-paso-demensajesenjavav1b-62505552)
+        * [l3-cliente-servidorenjava-v1b](http://es.slideshare.net/AlejandroCalderonMat/l3-cliente-servidorenjavav1b)
+        * [l4-rmi-enjava-v1a](http://es.slideshare.net/AlejandroCalderonMat/l4-rmi-enjavav1a)
+        * [l5-rmi-callback-v1b](http://es.slideshare.net/AlejandroCalderonMat/l5-rmi-callbackv1b)
       * 3 - Desarrollo de aplicaciones distribuidas en CORBA
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l6-corba-enjavav1d|l6-corba-enjava-v1d}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l7-corba-detallesv1b|l7-corba-detalles-v1b}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l8-corba-serviciosv1a|l8-corba-servicios-v1a}}
+        * [l6-corba-enjava-v1d](http://es.slideshare.net/AlejandroCalderonMat/l6-corba-enjavav1d)
+        * [l7-corba-detalles-v1b](http://es.slideshare.net/AlejandroCalderonMat/l7-corba-detallesv1b)
+        * [l8-corba-servicios-v1a](http://es.slideshare.net/AlejandroCalderonMat/l8-corba-serviciosv1a)
       * 4 - Aplicaciones de Internet
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l9-soap-introduccionv1b|l9-soap-introduccion-v1b}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l10-servicio-webv1b|l10-servicio-web-v1b}}
+        * [l9-soap-introduccion-v1b](http://es.slideshare.net/AlejandroCalderonMat/l9-soap-introduccionv1b)
+        * [l10-servicio-web-v1b](http://es.slideshare.net/AlejandroCalderonMat/l10-servicio-webv1b)
       * 5 - Desarrollo de aplicaciones distribuidas con .NET
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l11-dotnetv1c-62505580|l11-dotnet-v1c}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l12-dotnet-progv1c|l12-dotnet-prog-v1c}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l13-dotnet-wsv1c|l13-dotnet-ws-v1c}}
+        * [l11-dotnet-v1c](http://es.slideshare.net/AlejandroCalderonMat/l11-dotnetv1c-62505580)
+        * [l12-dotnet-prog-v1c](http://es.slideshare.net/AlejandroCalderonMat/l12-dotnet-progv1c)
+        * [l13-dotnet-ws-v1c](http://es.slideshare.net/AlejandroCalderonMat/l13-dotnet-wsv1c)
       * 6 - Paradigmas avanzados de computación distribuida
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l14-avanzadov1a|l14-avanzado-v1a}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l15-tendenciasv1b|l15-tendencias-v1b}}
+        * [l14-avanzado-v1a](http://es.slideshare.net/AlejandroCalderonMat/l14-avanzadov1a)
+        * [l15-tendencias-v1b](http://es.slideshare.net/AlejandroCalderonMat/l15-tendenciasv1b)
 
 
 ## Trabajos y proyectos
