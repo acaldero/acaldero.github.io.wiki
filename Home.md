@@ -118,8 +118,7 @@ Publicaciones a destacar:
 
 Seminarios para el Grupo de Usuarios de Linux (GUL) de la UC3M:
 * [Experimentar fácilmente con sistemas RAID](http://wiki.gul.es/doku.php?id=charlas_definitivas_marzo_2006#raid)
-  * [Video con la charla](http://audiovisuales.uc3m.es/uc3mtv/wmlarge/index.php?mms=http://homer.uc3m.es/audiovisuales/Cursos/GUL/2006/Gul-RAID-06-04-06.wmv&titulo=Jornadas%20Técnica
-sGUL:%20RAID&duracion=01:09:00)
+  * [Video con la charla](https://arcamm.uc3m.es/arcamm_3/item/show/2136978c5506dfa18ed5aee01a0c7b68?title=Gul&record_date_start=2005-10-01&record_date_end=2011-11-12&order_label=g_publish_date+DESC)
     * {{:teach:gul-raid-v4i.pdf|Transparencias}}
 * [Introducción a la virtualización de plataforma](http://wiki.gul.es/doku.php?id=charlas_definitivas_marzo_2007#virtualizacion)
 
