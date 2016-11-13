@@ -107,12 +107,12 @@ Publicaciones a destacar:
 
 ## Documentación
 
-* [Documentos (mandatos en sistemas operativos)](http://arcos.inf.uc3m.es/~acaldero/GPL/Docs/index.html) [GPL2](public/gpl2)
+* [Documentos (mandatos en sistemas operativos)](http://arcos.inf.uc3m.es/~acaldero/GPL/Docs/index.html) 'GPL2'
 
 ## Software
 
-* [SpiderBot (Robots para web)](http://arcos.inf.uc3m.es/~acaldero/GPL/WebTools/index.html) [GPL2](public/gpl2)
-* [MiMPI](http://arcos.inf.uc3m.es/~mimpi)
+* [SpiderBot](https://github.com/acaldero/SpiderBot/wiki) 'GPL2'
+* [MiMPI](https://github.com/acaldero/MiMPI/wiki) 'GPL2'
 
 ## Seminarios y charlas
 
