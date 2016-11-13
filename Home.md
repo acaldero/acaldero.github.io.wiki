@@ -21,7 +21,7 @@ Avda. de La Universidad **30**
 |----------|-------|--------|-----------|--------|-------------------|  
 | 2.2B17   |       |        |           |        | 16:00 a 18:00 (*) |  
 
-(*) !!**Las tutorias precisan de confirmación previa a través de correo electrónico.**!!
+(!*!) !!**Las tutorias precisan de confirmación previa a través de correo electrónico.**!!
 
 
 ## Asignaturas
@@ -50,10 +50,10 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
         * {{:teach:grado-dso:clases-6b-memoria_agf-v3h.pdf|}}
     * Slides:
       * 5 - File systems
-        * {{:teach:grado-dso:lessons-5a-fs_introduction-v4a.pdf|}}
-        * {{:teach:grado-dso:lessons-5b-fs_design-v4h.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-systems-v4a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-system-design-v4a|}}
       * 6 - Memory management
-        * {{:teach:grado-dso:lessons-6a-mem_introduction-v2f.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l6a-introduction-to-memory-management-v2f|}}
 
   * [Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infoso/)
     * Transparencias:
@@ -67,7 +67,7 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * Sesión 10 - Procesos
         * {{:teach:grado-so:clase_10-v1c.pdf|}}
       * Sesión 12 - Tuberías
-        * {{:teach:grado-so:clase_12-v1c.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c|}}
       * Sesión 26 - Shell-scripts
         * {{:teach:grado-so:clase_13-v1c.pdf|}}
       * Sesiones 23,25,27 y 28 - Sistema de ficheros
@@ -78,29 +78,22 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~infoec/)
     * Transparencias:
       * 1 - Introducción a los computadores
-        * {{:teach:grado-ec:t1-introduccion-v3e.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t1-introduccionv3e-62505317|}}
       * 2 - Representación de la información
-        * {{:teach:grado-ec:t2-representacion-v4c.pdf|}}
-        * {{:teach:grado-ec:e2-problemas_representacion-v2d.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t2-representacionv4c|}}
       * 3 - Fundamentos de la programación en ensamblador
-        * {{:teach:grado-ec:t3-ensamblador_i-v1f.pdf|}}
-        * {{:teach:grado-ec:t3-ensamblador_ii-v1d.pdf|}}
-        * {{:teach:grado-ec:t3-ensamblador_iii-v1d.pdf|}}
-        * {{:teach:grado-ec:guia-mips.pdf|}}
-        * {{:teach:grado-ec:x3-marco_de_pila-v3a.pdf|}}
-        * {{:teach:grado-ec:e3-enunciados_ensamblador-v1b.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iv1f-62505340|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiv1d|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiiv1d|}}
       * 4 - El procesador
-        * {{:teach:grado-ec:t4-procesador_i-v3c.pdf|}}
-        * {{:teach:grado-ec:t4-procesador_ii-v3c.pdf|}}
-        * {{:teach:grado-ec:e4-enunciados_procesador-v2a.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iv3d-62505517|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iiv3c|}}
       * 5 - Jerarquía de memoria
-        * {{:teach:grado-ec:t5-memoria_i_intro-v4a.pdf|}}
-        * {{:teach:grado-ec:t5-memoria_ii_cache-v4a.pdf|}}
-        * {{:teach:grado-ec:t5-memoria_iii_virtual-v4c.pdf|}}
-        * {{:teach:grado-ec:e5-enunciados_memoria-v2c.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iintrov4a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iicachev4a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iiivirtualv4c|}}
       * 6 - Técnicas de E/S y dispositivos periféricos
-        * {{:teach:grado-ec:t6-eys-v2c.pdf|}}
-        * {{:teach:grado-ec:e6-enunciados_eys-v2a.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t6-eysv2c|}}
 
 * Máster en Ciencia y Tecnología Informática:
   * [Diseño de sistemas distribuidos](http://arcos.inf.uc3m.es/~dsd/)
@@ -108,7 +101,8 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * 2 - Sistemas de altas prestaciones en entornos distribuidos
         * {{:teach:mcti-dsd:mcti-dsd-hpc-v8d.pdf|}}
       * 3 - Sistemas de almacenamiento escalables
-        * {{:teach:mcti-dsd:mcti-dsd-se-v2d.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b|}}
 
 * Métodos Analíticos para Datos Masivos: Big Data / Master in Big Data Analytics:
   * [Fundamentals of Big Data Software and Hardware Technologies](http://arcos.inf.uc3m.es/~dsd/)
@@ -131,26 +125,26 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * 0 - Presentación
         * {{:teach:ii-dad:l0-presentacion-v1c.pdf|}}
       * 1 - Introducción
-        * {{:teach:ii-dad:l1-introduccion-v1a.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l1-introduccionv1a|}}
       * 2 - Desarrollo de aplicaciones distribuidas en Java
-        * {{:teach:ii-dad:l2-paso_de_mensajes_en_java-v1b.pdf|}}
-        * {{:teach:ii-dad:l3-cliente_servidor_en_java-v1b.pdf|}}
-        * {{:teach:ii-dad:l4-rmi_en_java-v1a.pdf|}}
-        * {{:teach:ii-dad:l5-rmi_callback-v1b.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l2-paso-demensajesenjavav1b-62505552|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l3-cliente-servidorenjavav1b|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l4-rmi-enjavav1a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-rmi-callbackv1b|}}
       * 3 - Desarrollo de aplicaciones distribuidas en CORBA
-        * {{:teach:ii-dad:l6-corba_en_java-v1d.pdf|}}
-        * {{:teach:ii-dad:l7-corba_detalles-v1b.pdf|}}
-        * {{:teach:ii-dad:l8-corba_servicios-v1a.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l6-corba-enjavav1d|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l7-corba-detallesv1b|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l8-corba-serviciosv1a|}}
       * 4 - Aplicaciones de Internet
-        * {{:teach:ii-dad:l9-soap_introduccion-v1b.pdf|}}
-        * {{:teach:ii-dad:l10-servicio_web-v1b.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l9-soap-introduccionv1b|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l10-servicio-webv1b|}}
       * 5 - Desarrollo de aplicaciones distribuidas con .NET
-        * {{:teach:ii-dad:l11-dotnet-v1c.pdf|}}
-        * {{:teach:ii-dad:l12-dotnet_prog-v1c.pdf|}}
-        * {{:teach:ii-dad:l13-dotnet_ws-v1c.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l11-dotnetv1c-62505580|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l12-dotnet-progv1c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l13-dotnet-wsv1c|}}
       * 6 - Paradigmas avanzados de computación distribuida
-        * {{:teach:ii-dad:l14-avanzado-v1a.pdf|}}
-        * {{:teach:ii-dad:l15-tendencias-v1b.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l14-avanzadov1a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l15-tendenciasv1b|}}
 
 
 ## Trabajos y proyectos
