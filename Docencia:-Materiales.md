@@ -1,7 +1,10 @@
 
+***
 
-`Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/licenses/by-nc/4.0/`  
-`Otros materiales pueden estar sujetos a posibles distintas licencias.`
+* Material propio dado bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/)
+* Otros materiales pueden estar sujetos a posibles distintas licencias.
+
+***
 
 * Grado en Ingeniería Informática:
   * [Diseño de Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infodso/)
@@ -11,7 +14,7 @@
       * 2 - Aspectos principales del funcionamiento de un sistema operativo
         * [clases-2-funcionamiento-v2d](http://es.slideshare.net/AlejandroCalderonMat/clases-2funcionamientov2d)
       * 3 - Procesos, hilos y planificación
-        * {{:teach:grado-dso:clases-3-procesos-v2c.pdf|}}
+        * [clases-3-procesos-v2b](http://es.slideshare.net/AlejandroCalderonMat/diseo-de-sistemas-operativos-procesos-hilos-y-planificacin-v2b)
       * 4 - Drivers y servicios ampliados
         * [clases-3-drv-sa-v4b](http://es.slideshare.net/AlejandroCalderonMat/clases-3drv-sav4b)
       * 5 - Sistemas de ficheros
