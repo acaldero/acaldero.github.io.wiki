@@ -125,5 +125,5 @@ sGUL:%20RAID&duracion=01:09:00)
 
 ## Recopilación de enlaces útiles
 
-* [Enlaces útiles](public/links)
+* [Enlaces útiles](https://github.com/acaldero/acaldero.github.io/wiki/Otros:-enlaces-%C3%BAtiles)
 
