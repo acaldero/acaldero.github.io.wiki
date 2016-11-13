@@ -21,7 +21,7 @@ Avda. de La Universidad **30**
 |----------|-------|--------|-----------|--------|-------------------|  
 | 2.2B17   |       |        |           |        | 16:00 a 18:00 (*) |  
 
-(**) !!**Las tutorias precisan de confirmación previa a través de correo electrónico.**!!
+`(*) Las tutorias precisan de confirmación previa a través de correo electrónico.`
 
 
 ## Asignaturas
@@ -32,8 +32,6 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
 * Grado en Ingeniería Informática:
   * [Diseño de Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infodso/)
     * Transparencias:
-      * 0 - Presentación de la asignatura
-        * {{:teach:grado-dso:l0-presentacion-v4d.pdf|}}
       * 1 - Introducción
         * [clases-1-introduccion-v3b](http://es.slideshare.net/AlejandroCalderonMat/clases-1introduccionv3b)
       * 2 - Aspectos principales del funcionamiento de un sistema operativo
@@ -99,10 +97,10 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
   * [Diseño de sistemas distribuidos](http://arcos.inf.uc3m.es/~dsd/)
     * Transparencias:
       * 2 - Sistemas de altas prestaciones en entornos distribuidos
-        * {{:teach:mcti-dsd:mcti-dsd-hpc-v8d.pdf|}}
+        * [sistemas-de-altas-prestaciones-en-entornos-distribuidos-v9a](http://es.slideshare.net/AlejandroCalderonMat/sistemas-de-altas-prestaciones-en-entornos-distribuidos-v9a)
       * 3 - Sistemas de almacenamiento escalables
         * [mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c](http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c)
-        * (mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b)[http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b)
+        * [mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b](http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b)
 
 * Métodos Analíticos para Datos Masivos: Big Data / Master in Big Data Analytics:
   * [Fundamentals of Big Data Software and Hardware Technologies](http://arcos.inf.uc3m.es/~dsd/)
@@ -122,8 +120,6 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
 * Ingeniería Informática:
   * [Desarrollo de Aplicaciones Distribuidas](http://www.arcos.inf.uc3m.es/~dad/)
     * Transparencias:
-      * 0 - Presentación
-        * {{:teach:ii-dad:l0-presentacion-v1c.pdf|}}
       * 1 - Introducción
         * [l1-introduccion-v1a](http://es.slideshare.net/AlejandroCalderonMat/l1-introduccionv1a)
       * 2 - Desarrollo de aplicaciones distribuidas en Java
