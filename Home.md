@@ -21,7 +21,7 @@ Avda. de La Universidad **30**
 |----------|-------|--------|-----------|--------|-------------------|  
 | 2.2B17   |       |        |           |        | 16:00 a 18:00 (*) |  
 
-(!*!) !!**Las tutorias precisan de confirmación previa a través de correo electrónico.**!!
+(**) !!**Las tutorias precisan de confirmación previa a través de correo electrónico.**!!
 
 
 ## Asignaturas
@@ -35,25 +35,25 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * 0 - Presentación de la asignatura
         * {{:teach:grado-dso:l0-presentacion-v4d.pdf|}}
       * 1 - Introducción
-        * {{:teach:grado-dso:clases-1-introduccion-v2e.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-1introduccionv3b|clases-1-introduccion-v3b}}
       * 2 - Aspectos principales del funcionamiento de un sistema operativo
-        * {{:teach:grado-dso:clases-2-funcionamiento-v2b.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-2funcionamientov2d|clases-2-funcionamiento-v2d}}
       * 3 - Procesos, hilos y planificación
         * {{:teach:grado-dso:clases-3-procesos-v2c.pdf|}}
       * 4 - Drivers y servicios ampliados
-        * {{:teach:grado-dso:clases-4-drv_sa-v1d.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-3drv-sav4b|clases-3-drv-sa-v4b}}
       * 5 - Sistemas de ficheros
-        * {{:teach:grado-dso:clases-5a-sf_introduccion-v4c.pdf|}}
-        * {{:teach:grado-dso:clases-5b-sf_agf-v5c.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-4asf-introduccionv4d|clases-4a-sf-introduccion-v4d}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-4bsf-agfv5c|clases-4b-sf-agf-v5c}}
       * 6 - Gestión de memoria
-        * {{:teach:grado-dso:clases-6a-memoria_introduccion-v2g.pdf|}}
-        * {{:teach:grado-dso:clases-6b-memoria_agf-v3h.pdf|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-5amemoria-introduccionv2g|clases-5a-memoria-introduccion-v2g}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/clases-5bmemoria-agfv3h|clases-5b-memoria-agf-v3h}}
     * Slides:
       * 5 - File systems
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-systems-v4a|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-system-design-v4a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-systems-v4a|l5-introduction-to-file-systems-v4a}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-introduction-to-file-system-design-v4a|l5-introduction-to-file-system-design-v4a}}
       * 6 - Memory management
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l6a-introduction-to-memory-management-v2f|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l6a-introduction-to-memory-management-v2f|l6a-introduction-to-memory-management-v2f}}
 
   * [Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infoso/)
     * Transparencias:
@@ -67,7 +67,7 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * Sesión 10 - Procesos
         * {{:teach:grado-so:clase_10-v1c.pdf|}}
       * Sesión 12 - Tuberías
-        * {{http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c|ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c}}
       * Sesión 26 - Shell-scripts
         * {{:teach:grado-so:clase_13-v1c.pdf|}}
       * Sesiones 23,25,27 y 28 - Sistema de ficheros
@@ -78,22 +78,22 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~infoec/)
     * Transparencias:
       * 1 - Introducción a los computadores
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t1-introduccionv3e-62505317|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t1-introduccionv3e-62505317|t1-introduccion-v3e}}
       * 2 - Representación de la información
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t2-representacionv4c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t2-representacionv4c|t2-representacion-v4c}}
       * 3 - Fundamentos de la programación en ensamblador
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iv1f-62505340|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiv1d|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiiv1d|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iv1f-62505340|t3-ensamblador-i-v1f}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiv1d|t3-ensamblador-ii-v1d}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiiv1d|t3-ensamblador-iii-v1d}}
       * 4 - El procesador
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iv3d-62505517|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iiv3c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iv3d-62505517|t4-procesador-i-v3d}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iiv3c|t4-procesador-ii-v3c}}
       * 5 - Jerarquía de memoria
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iintrov4a|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iicachev4a|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iiivirtualv4c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iintrov4a|t5-memoria-ii-ntro-v4a}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iicachev4a|t5-memoria-ii-cache-v4a}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iiivirtualv4c|t5-memoria-iii-virtual-v4c}}
       * 6 - Técnicas de E/S y dispositivos periféricos
-        * {{http://es.slideshare.net/AlejandroCalderonMat/t6-eysv2c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/t6-eysv2c|t6-eys-v2c}}
 
 * Máster en Ciencia y Tecnología Informática:
   * [Diseño de sistemas distribuidos](http://arcos.inf.uc3m.es/~dsd/)
@@ -125,26 +125,26 @@ Material propio dado bajo licencia CC BY-NC 4.0: http://creativecommons.org/lice
       * 0 - Presentación
         * {{:teach:ii-dad:l0-presentacion-v1c.pdf|}}
       * 1 - Introducción
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l1-introduccionv1a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l1-introduccionv1a|l1-introduccion-v1a}}
       * 2 - Desarrollo de aplicaciones distribuidas en Java
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l2-paso-demensajesenjavav1b-62505552|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l3-cliente-servidorenjavav1b|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l4-rmi-enjavav1a|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-rmi-callbackv1b|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l2-paso-demensajesenjavav1b-62505552|l2-paso-demensajesenjava-v1b}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l3-cliente-servidorenjavav1b|l3-cliente-servidorenjava-v1b}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l4-rmi-enjavav1a|l4-rmi-enjava-v1a}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l5-rmi-callbackv1b|l5-rmi-callback-v1b}}
       * 3 - Desarrollo de aplicaciones distribuidas en CORBA
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l6-corba-enjavav1d|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l7-corba-detallesv1b|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l8-corba-serviciosv1a|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l6-corba-enjavav1d|l6-corba-enjava-v1d}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l7-corba-detallesv1b|l7-corba-detalles-v1b}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l8-corba-serviciosv1a|l8-corba-servicios-v1a}}
       * 4 - Aplicaciones de Internet
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l9-soap-introduccionv1b|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l10-servicio-webv1b|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l9-soap-introduccionv1b|l9-soap-introduccion-v1b}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l10-servicio-webv1b|l10-servicio-web-v1b}}
       * 5 - Desarrollo de aplicaciones distribuidas con .NET
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l11-dotnetv1c-62505580|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l12-dotnet-progv1c|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l13-dotnet-wsv1c|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l11-dotnetv1c-62505580|l11-dotnet-v1c}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l12-dotnet-progv1c|l12-dotnet-prog-v1c}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l13-dotnet-wsv1c|l13-dotnet-ws-v1c}}
       * 6 - Paradigmas avanzados de computación distribuida
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l14-avanzadov1a|}}
-        * {{http://es.slideshare.net/AlejandroCalderonMat/l15-tendenciasv1b|}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l14-avanzadov1a|l14-avanzado-v1a}}
+        * {{http://es.slideshare.net/AlejandroCalderonMat/l15-tendenciasv1b|l15-tendencias-v1b}}
 
 
 ## Trabajos y proyectos
@@ -253,13 +253,3 @@ sGUL:%20RAID&duracion=01:09:00)
 
   * [Enlaces útiles](public/links)
 
-## Tips
-
-*  Error on dokuwiki site.
-*  Problem:
-Deprecated: Assigning the return value of new by reference is deprecated in dokuwiki/inc/parserutils.php on line
-Deprecated: Function split() is deprecated in dokuwiki/inc/auth.php on line
-*  Possible solution:
-  - Edit /dokuwiki/inc/init.php
-  - Change from: \\  if (!defined('DOKU_E_LEVEL')) { error_reporting(E_ALL ^ E_NOTICE); } \\ To: \\ if (!defined('DOKU_E_LEVEL')) { error_reporting(E_ALL ^ ~E_NOTICE ^ ~E_DEPRECATED);
-}
