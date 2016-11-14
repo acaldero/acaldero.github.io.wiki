@@ -33,22 +33,26 @@
   * [Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infoso/)
     * Transparencias:
       * Sesión 2 y 4 - Introducción al entorno de trabajo
-        * {{:teach:grado-so:clase_02-v2b.pdf|}}
-        * {{:teach:grado-so:clase_04-v2b.pdf|}}
         * {{:teach:grado-so:clase_instalacion_linux-v3a.pdf|}}
-        * {{:teach:grado-so:clase_cfaqs-v1a.pdf|}}
+        * [clase_02-lenguajec-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase02-lenguaje-c-punteros-y-paso-de-parmetros-v1c)
+        * [clase_02-linux-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase02-lenguaje-c-mandatos-bsicos-de-linux-v1d)
+        * [clase_04-depuracion-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase04-lenguaje-c-depuracin-de-programas-v1d)
+        * [clase_04-linux-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase04-mandatos-bsicos-de-linux-ii-v1d)
+        * [clase_cfaqs-v1a.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase-lenguaje-c-preguntas-frecuentes-v1a)
+        * [clase_04-lenguajec-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase04-lenguaje-c-strings-y-bibliotecas-v1d)
       * Sesión 6 - Llamadas al sistema
-        * {{:teach:grado-so:clase_06-v2a.pdf|}}
+        * [clase_06-compilacion-v1e.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase06-lenguaje-c-compilacin-v1e)
+        * [clase_06-llsistema-v1f.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase06-lenguaje-c-llamadas-al-sistema-v1f)
       * Sesión 10 - Procesos
-        * {{:teach:grado-so:clase_10-v1c.pdf|}}
+        * [clase_10-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase10-lenguaje-c-procesos-v1c)
       * Sesión 12 - Tuberías
         * [ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c](http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c)
       * Sesión 26 - Shell-scripts
-        * {{:teach:grado-so:clase_13-v1c.pdf|}}
+        * [clase_13-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase13-linux-shellscripting-v2c)
       * Sesiones 23,25,27 y 28 - Sistema de ficheros
         * {{:teach:grado-so:06-sistema_de_ficheros-v2c.pdf|}}
         * {{:teach:grado-so:06-sistema_de_ficheros-diseno-v2d.pdf|}}
-        * {{:teach:grado-so:clase_28-mv_v2b.pdf|}}
+        * [clase_28-mv_v2b.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase28-linux-sistemas-de-ficheros-v2b)
 
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~infoec/)
     * Transparencias:
