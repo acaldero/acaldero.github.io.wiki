@@ -1,8 +1,7 @@
 
 ***
 
-* Material propio dado bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/)
-* Otros materiales pueden estar sujetos a posibles distintas licencias.
+* Material propio dado bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/) 
 
 ***
 
