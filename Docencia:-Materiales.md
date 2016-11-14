@@ -33,7 +33,6 @@
   * [Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infoso/)
     * Transparencias:
       * Sesión 2 y 4 - Introducción al entorno de trabajo
-        * {{:teach:grado-so:clase_instalacion_linux-v3a.pdf|}}
         * [clase_02-lenguajec-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase02-lenguaje-c-punteros-y-paso-de-parmetros-v1c)
         * [clase_02-linux-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase02-lenguaje-c-mandatos-bsicos-de-linux-v1d)
         * [clase_04-depuracion-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase04-lenguaje-c-depuracin-de-programas-v1d)
@@ -46,12 +45,11 @@
       * Sesión 10 - Procesos
         * [clase_10-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase10-lenguaje-c-procesos-v1c)
       * Sesión 12 - Tuberías
-        * [ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c](http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c)
+        * [clase_12-pipes--v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c)
       * Sesión 26 - Shell-scripts
         * [clase_13-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase13-linux-shellscripting-v2c)
       * Sesiones 23,25,27 y 28 - Sistema de ficheros
-        * {{:teach:grado-so:06-sistema_de_ficheros-v2c.pdf|}}
-        * {{:teach:grado-so:06-sistema_de_ficheros-diseno-v2d.pdf|}}
+        * [clase_06-sf-v2c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase06-sistemas-de-ficheros-v2c)
         * [clase_28-mv_v2b.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase28-linux-sistemas-de-ficheros-v2b)
 
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~infoec/)
