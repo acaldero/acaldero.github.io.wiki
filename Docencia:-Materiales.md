@@ -1,9 +1,5 @@
 
-***
-
-* Material propio dado bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/) 
-
-***
+> Material propio dado bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/) 
 
 * Grado en Ingeniería Informática:
   * [Diseño de Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infodso/)
