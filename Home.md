@@ -26,9 +26,8 @@ Avda. de La Universidad **30**
 
 ## Asignaturas
 
-Impartición de distintas asignaturas en distintas titulaciones.
-Materiales sujetos a posibles licencias.  
-Disponible el material bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/)
+Impartición de distintas asignaturas en distintas titulaciones: [material disponible](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales).  
+Disponible el material bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/) (materiales ajenos sujetos a otras posibles licencias).  
 
 * Grado en Ingeniería Informática:
   * [Diseño de Sistemas Operativos](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
@@ -40,7 +39,7 @@ Disponible el material bajo licencia [CC BY-NC 4.0](http://creativecommons.org/l
   * [Fundamentals of Big Data Software and Hardware Technologies](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
 * Ingeniería Técnica en Informática de Gestión:
   * [Estructura de Computadores](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
-    * [Sistemas Tolerantes a Fallos](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
+  * [Sistemas Tolerantes a Fallos](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
 * Ingeniería Informática:
   * [Desarrollo de Aplicaciones Distribuidas](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
 
