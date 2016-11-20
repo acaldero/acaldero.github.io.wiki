@@ -98,8 +98,12 @@ Como principales proyectos de investigación, destacaría:
 ## Publicaciones
 
 Publicaciones a destacar:
-* [En conferencias](acaldero_conferencias)
-* [Revistas (y LNCS)](acaldero_revistas)
+* Improving performance using computational compression through memoization: A case study using a Railway Power Consumption Simulator, Alejandro Calderón, Alberto García, Félix García-Carballeira, Jesús Carretero, Javier Fernández, International Journal of High Performance Computing Applications, January, 2016, SAGE
+* Expanding the volunteer computing scenario: A novel approach to use parallel applications on volunteer computing , Alejandro Calderón, Felix García-Carballeira, Borja Bergua, Luis Miguel Sánchez and Jesús Carretero, Future Generation Computer Systems , 28, 6, June, 2012, Elsevier , 0167-739X, 881-889, Impact factor: 2.365 (2010), http://dx.doi.org/10.1016/j.future.2011.04.004
+* Fault tolerant file models for parallel file systems: introducing distribution patterns for every file., Alejandro Calderón, Félix García-Carballeira, Luis Miguel Sánchez, Jose Daniel García, Javier Fernández Muñoz, Journal of Supercomputing, 47, 3, January, 2009, The Journal of Supercomputing, Springer, 312-334, http://www.springerlink.com/content/2663l140n7v6l832/
+* The Design of the Expand Parallel File System, Félix García,Alejandro Calderón,Jesús Carretero,José María Pérez,Javier Fernández, International Journal of High Performance Computing Applications, 17, 1, February, 2003, SAGE Publications, 1094-3420, 21-37
+* An Implementation of MPI-IO on Expand: A Parallel File System Based on NFS Servers, Alejandro Calderón,Félix García,Jesús Carretero,José María Pérez,Javier Fernández, Recent Advances in Parallel Virtual Machine and Message Passing Interface, 9th European PVM/MPI User, 2474, Linz, Austria, January, 2002, 0302-9743, 306-313, Lecture Notes in Computer Science
+* MiMPI: A Multithread-Safe Implementation of MPI, Félix García,Alejandro Calderón,Jesús Carretero, Recent Advances in Parallel Virtual Machine and Message Passing Interface: 6th European PVM/MPI User, 1697, Barcelona, Spain, January, 1999, 0302-9743, 207-214, Lecture Notes in Computer Science
 
 
 # Proyectos personales y seminarios a destacar
