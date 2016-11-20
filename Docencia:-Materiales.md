@@ -80,10 +80,8 @@
   * [Fundamentals of Big Data Software and Hardware Technologies](http://arcos.inf.uc3m.es/~dsd/)
     * Slides:
       * 3 - Introduction to virtualization
-        * {{:teach:mbda-fbgsht:lesson3-virtualization-v2b.pdf|}}
+        * [lesson4-intro-cloud-v2e.pdf](http://es.slideshare.net/AlejandroCalderonMat/lesson3-fundamentals-of-virtualization-v2b)
         * [lesson3-virtualization-vbox-v2a.pdf](http://es.slideshare.net/AlejandroCalderonMat/lesson3-virtualization-handson-with-virtualbox-and-cloudera-v2a)
-      * 4 - Introduction to Cloud Computing
-        * {{:teach:mbda-fbgsht:lesson4-intro-cloud-v2e.pdf|}}
       * 11 - Introduction to Distributed Computing
         * [lesson11-distributed-computing-v1b.pdf](http://es.slideshare.net/AlejandroCalderonMat/lesson11-introduction-to-distributed-computing-v1b)
 
