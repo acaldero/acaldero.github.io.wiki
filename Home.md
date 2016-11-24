@@ -86,8 +86,9 @@ Como principales líneas de investigación, destacaría:
 ## Proyectos de investigación
 
 Como principales proyectos de investigación, destacaría:
-*  [MiMPI: Una implementación multithread de MPI](http://www.arcos.inf.uc3m.es/~mimpi)
-*  [Expand: Un sistema de ficheros paralelo para clusters basado en NFS](http://www.arcos.inf.uc3m.es/~xpn)
+*  [MiMPI: Una implementación multithread de MPI](https://mimpi.github.io/)
+*  [ComBoS: BOINC Simulator](https://arcos-combos.github.io/)
+*  [Expand: Un sistema de ficheros paralelo multi-arquitectura](http://www.arcos.inf.uc3m.es/~xpn)
 *  [HiPerVoCo: High Performance Volunteer Computing](http://www.arcos.inf.uc3m.es/~hipervoco/doku.php)
 *  [Soporte de tolerancia a fallos para sistemas de ficheros paralelos](http://www.arcos.inf.uc3m.es/~xpn)
 *  [Reliable, safe and high performance storage techniques in GRID environments](http://www.arcos.inf.uc3m.es/~xpn)
