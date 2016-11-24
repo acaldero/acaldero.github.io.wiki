@@ -88,10 +88,10 @@ Como principales líneas de investigación, destacaría:
 Como principales proyectos de investigación, destacaría:
 *  [MiMPI: Una implementación multithread de MPI](https://mimpi.github.io/)
 *  [ComBoS: BOINC Simulator](https://arcos-combos.github.io/)
-*  [Expand: Un sistema de ficheros paralelo multi-arquitectura](http://www.arcos.inf.uc3m.es/~xpn)
+*  [Expand: Un sistema de ficheros paralelo multi-arquitectura](https://arcos-xpn.github.io/)
 *  [HiPerVoCo: High Performance Volunteer Computing](http://www.arcos.inf.uc3m.es/~hipervoco/doku.php)
-*  [Soporte de tolerancia a fallos para sistemas de ficheros paralelos](http://www.arcos.inf.uc3m.es/~xpn)
-*  [Reliable, safe and high performance storage techniques in GRID environments](http://www.arcos.inf.uc3m.es/~xpn)
+*  [Soporte de tolerancia a fallos para sistemas de ficheros paralelos](https://arcos-xpn.github.io/)
+*  [Reliable, safe and high performance storage techniques in GRID environments](https://arcos-xpn.github.io/)
 
 ## Estancias
 * Estancia en el [HLRS](http://www.hlrs.de/) de Stuttgart bajo el programa [HPC-Europa](http://www.hpc-europa.org/)
