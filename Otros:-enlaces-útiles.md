@@ -119,7 +119,7 @@
 
 ## Borrar coockies del portal UC3M (y desbloquear la carga con ello)
 
-<a href="#" onclick="borrarCookiesPortalUc3m();">Borrar</a>
+<a href="#" onclick="borrarCookiesPortalUc3m(); alert('a');">Borrar antiguas coockies...</a>
 
 <script type="text/javascript">
 function borrarCookiesPortalUc3m()
