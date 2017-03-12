@@ -9,7 +9,7 @@ Tel:    **+34 91 624 9497**
 Fax:    **+34 91 624 9129**                             
 E-mail: **acaldero &#64; arcos.inf.uc3m.es**
   
-[Universidad Carlos III de Madrid](http://www.uc3m.es)  [clean-cookies](https://sso.uc3m.es/limpiar/)
+[Universidad Carlos III de Madrid](http://www.uc3m.es)  [clean-cookies](https://sso.uc3m.es/limpiar/)  
 Avda. de La Universidad **30**                           
 **28911** Leganés, Madrid                                
 
