@@ -47,7 +47,7 @@ Disponible el material bajo licencia [CC BY-NC 4.0](http://creativecommons.org/l
 
 Respecto a la oferta de trabajos dirigidos y/o proyectos fin de carrera y/o trabajos fin de grado:
 * Se ofertan distintos tipos, aunque también el alumno puede proponer temas que sean de su interés.
-* La lista de los trabajos que oferto están en el **[tablón de los PFC/TFG de la UC3M](https///aplicaciones.uc3m.es/pfc/LoginAction.do)**
+* La lista de los trabajos que oferto están en el ** [tablón de los PFC/TFG de la UC3M](https///aplicaciones.uc3m.es/pfc/LoginAction.do) **
 * IMPORTANTE: Si después de 6 meses no hay conocimiento del progreso del proyecto/trabajo asignado, se entenderá que ha sido abandonado.
 
 [Algunas recomendaciones sobre trabajos dirigidos, proyectos fin de carrera y trabajos fin de grado.](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-TFG-PFC)
