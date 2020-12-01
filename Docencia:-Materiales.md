@@ -35,24 +35,24 @@
   * [Sistemas Operativos](http://www.arcos.inf.uc3m.es/~infoso/)
     * Transparencias:
       * Sesión 2 y 4 - Introducción al entorno de trabajo
-        * [clase_02-lenguajec-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase02-lenguaje-c-punteros-y-paso-de-parmetros-v1c)
-        * [clase_02-linux-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase02-lenguaje-c-mandatos-bsicos-de-linux-v1d)
-        * [clase_04-depuracion-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase04-lenguaje-c-depuracin-de-programas-v1d)
-        * [clase_04-linux-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase04-mandatos-bsicos-de-linux-ii-v1d)
-        * [clase_cfaqs-v1a.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase-lenguaje-c-preguntas-frecuentes-v1a)
-        * [clase_04-lenguajec-v1d.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase04-lenguaje-c-strings-y-bibliotecas-v1d)
+        * [clase_02-lenguajec-v1c.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_02-lenguajec-v1c.pdf)
+        * [clase_02-linux-v1d.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_02-linux-v1d.pdf)
+        * [clase_04-depuracion-v1d.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_04-depuracion-v1d.pdf)
+        * [clase_04-linux-v1d.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_04-linux-v1d.pdf)
+        * [clase_cfaqs-v1a.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_cfaqs-v1a.pdf)
+        * [clase_04-lenguajec-v1d.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_04-lenguajec-v1d.pdf)
       * Sesión 6 - Llamadas al sistema
-        * [clase_06-compilacion-v1e.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase06-lenguaje-c-compilacin-v1e)
-        * [clase_06-llsistema-v1f.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase06-lenguaje-c-llamadas-al-sistema-v1f)
+        * [clase_06-compilacion-v1e.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_06-compilacion-v1e.pdf)
+        * [clase_06-llsistema-v1f.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_06-llsistema-v1f.pdf)
       * Sesión 10 - Procesos
-        * [clase_10-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase10-lenguaje-c-procesos-v1c)
+        * [clase_10-v1c.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_10-v1c.pdf)
       * Sesión 12 - Tuberías
         * [clase_12-pipes--v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/ssoo-uso-de-pipes-tuberas-para-comunicacin-entre-procesos-v1c)
       * Sesión 26 - Shell-scripts
-        * [clase_13-v1c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase13-linux-shellscripting-v2c)
+        * [clase_13-v1c.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_13-v1c.pdf)
       * Sesiones 23,25,27 y 28 - Sistema de ficheros
-        * [clase_06-sf-v2c.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase06-sistemas-de-ficheros-v2c)
-        * [clase_28-mv_v2b.pdf](http://es.slideshare.net/AlejandroCalderonMat/clase28-linux-sistemas-de-ficheros-v2b)
+        * [clase_06-sf-v2c.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_06-sf-v2c.pdf)
+        * [clase_28-mv_v2b.pdf](https://acaldero.github.io/slides/GII_Sistemas_Operativos/clase_28-mv_v2b.pdf)
 
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~infoec/)
     * Transparencias:
