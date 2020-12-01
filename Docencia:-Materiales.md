@@ -68,7 +68,7 @@
         * [t4-procesador-i-v3d](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t4-procesador-i-v3b.pdf)
         * [t4-procesador-ii-v3c](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t4-procesador-ii-v3b.pdf)
       * 5 - Jerarquía de memoria
-        * [t5-memoria-ii-ntro-v4a](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t5-memoria-i-intro-v4a.pdf)
+        * [t5-memoria-i-intro-v4a](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t5-memoria-i-intro-v4a.pdf)
         * [t5-memoria-ii-cache-v4a](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t5-memoria-ii-cache-v4a.pdf)
         * [t5-memoria-iii-virtual-v4c](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t5-memoria-iii-virtual-v4c.pdf)
       * 6 - Técnicas de E/S y dispositivos periféricos
@@ -78,10 +78,11 @@
   * [Diseño de sistemas distribuidos](http://arcos.inf.uc3m.es/~dsd/)
     * Transparencias:
       * 2 - Sistemas de altas prestaciones en entornos distribuidos
-        * [sistemas-de-altas-prestaciones-en-entornos-distribuidos-v9a](http://es.slideshare.net/AlejandroCalderonMat/sistemas-de-altas-prestaciones-en-entornos-distribuidos-v9a)
+        * [sistemas-de-altas-prestaciones-en-entornos-distribuidos-v9a](https://acaldero.github.io/slides/MCYTI_Disenyo_De_Sistemas_Distribuidos/mcti-dsd-hpc-v9c.pdf)
       * 3 - Sistemas de almacenamiento escalables
-        * [mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c](http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c)
-        * [mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b](http://es.slideshare.net/AlejandroCalderonMat/mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b)
+        * [mctidsd-sistemas-escalables-en-entornos-distribuidos-v4c](https://acaldero.github.io/slides/MCYTI_Disenyo_De_Sistemas_Distribuidos/mcti-dsd-se-v5b.pdf)
+        * [mctidsd-sistemas-escalables-en-entornos-distribuidos-hadoop-v4b](https://acaldero.github.io/slides/MCYTI_Disenyo_De_Sistemas_Distribuidos/mcti-dsd-se-hadoop-v4b.pdf)
+        * [mctidsd-sistemas-escalables-en-entornos-distribuidos-spark-v3b](https://acaldero.github.io/slides/MCYTI_Disenyo_De_Sistemas_Distribuidos/mcti-dsd-se-spark-v3b.pdf)
 
 * Métodos Analíticos para Datos Masivos: Big Data / Master in Big Data Analytics:
   * [Fundamentals of Big Data Software and Hardware Technologies](http://arcos.inf.uc3m.es/~dsd/)
