@@ -50,22 +50,22 @@
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~infoec/)
     * Transparencias:
       * 1 - Introducción a los computadores
-        * [t1-introduccion-v3e](http://es.slideshare.net/AlejandroCalderonMat/t1-introduccionv3e-62505317)
+        * [t1-introduccion-v3e](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t1-introduccionv3e-62505317)
       * 2 - Representación de la información
-        * [t2-representacion-v4c](http://es.slideshare.net/AlejandroCalderonMat/t2-representacionv4c)
+        * [t2-representacion-v4c](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t2-representacionv4c)
       * 3 - Fundamentos de la programación en ensamblador
-        * [t3-ensamblador-i-v1f](http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iv1f-62505340)
-        * [t3-ensamblador-ii-v1d](http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiv1d)
-        * [t3-ensamblador-iii-v1d](http://es.slideshare.net/AlejandroCalderonMat/t3-ensamblador-iiiv1d)
+        * [t3-ensamblador-i-v1f](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t3-ensamblador-iv1f-62505340)
+        * [t3-ensamblador-ii-v1d](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t3-ensamblador-iiv1d)
+        * [t3-ensamblador-iii-v1d](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t3-ensamblador-iiiv1d)
       * 4 - El procesador
-        * [t4-procesador-i-v3d](http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iv3d-62505517)
-        * [t4-procesador-ii-v3c](http://es.slideshare.net/AlejandroCalderonMat/t4-procesador-iiv3c)
+        * [t4-procesador-i-v3d](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t4-procesador-iv3d-62505517)
+        * [t4-procesador-ii-v3c](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t4-procesador-iiv3c)
       * 5 - Jerarquía de memoria
-        * [t5-memoria-ii-ntro-v4a](http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iintrov4a)
-        * [t5-memoria-ii-cache-v4a](http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iicachev4a)
-        * [t5-memoria-iii-virtual-v4c](http://es.slideshare.net/AlejandroCalderonMat/t5-memoria-iiivirtualv4c)
+        * [t5-memoria-ii-ntro-v4a](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t5-memoria-iintrov4a)
+        * [t5-memoria-ii-cache-v4a](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t5-memoria-iicachev4a)
+        * [t5-memoria-iii-virtual-v4c](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t5-memoria-iiivirtualv4c)
       * 6 - Técnicas de E/S y dispositivos periféricos
-        * [t6-eys-v2c](http://es.slideshare.net/AlejandroCalderonMat/t6-eysv2c)
+        * [t6-eys-v2c](https://acaldero.github.io/slides/GII_Estructura_De_Computadores/t6-eysv2c)
 
 * Máster en Ciencia y Tecnología Informática:
   * [Diseño de sistemas distribuidos](http://arcos.inf.uc3m.es/~dsd/)
