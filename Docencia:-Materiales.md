@@ -88,14 +88,15 @@
   * [Fundamentals of Big Data Software and Hardware Technologies](http://arcos.inf.uc3m.es/~dsd/)
     * Slides:
       * 3 - Introduction to virtualization
-        * [lesson4-intro-cloud-v2e.pdf](http://es.slideshare.net/AlejandroCalderonMat/lesson3-fundamentals-of-virtualization-v2b)
-        * [lesson3-virtualization-vbox-v2a.pdf](http://es.slideshare.net/AlejandroCalderonMat/lesson3-virtualization-handson-with-virtualbox-and-cloudera-v2a)
+        * [lesson3-virtualization-v2d.pdf](https://acaldero.github.io/slides/MADMBD_Fundamentals_of_Big_Data_Software_and_Hardware_Technologies/lesson3-virtualization-v2d.pdf)
+        * [lesson3-virtualization-extra_vbox-v2d.pdf](https://acaldero.github.io/slides/MADMBD_Fundamentals_of_Big_Data_Software_and_Hardware_Technologies/lesson3-virtualization-extra_vbox-v2d.pdf)
+        * [lesson3-virtualization-extra_docker-v1a.pdf](https://acaldero.github.io/slides/MADMBD_Fundamentals_of_Big_Data_Software_and_Hardware_Technologies/lesson3-virtualization-extra_docker-v1a.pdf)
       * 11 - Introduction to Distributed Computing
-        * [lesson11-distributed-computing-v1b.pdf](http://es.slideshare.net/AlejandroCalderonMat/lesson11-introduction-to-distributed-computing-v1b)
+        * [lesson11-distributed-computing-v1b.pdf](https://acaldero.github.io/slides/MADMBD_Fundamentals_of_Big_Data_Software_and_Hardware_Technologies/lesson4-intro-cloud-v2f.pdf)
 
 * Ingeniería Técnica en Informática de Gestión:
   * [Estructura de Computadores](http://www.arcos.inf.uc3m.es/~ec/)
-    * [Sistemas Tolerantes a Fallos](http://www.arcos.inf.uc3m.es/~stf/)
+  * [Sistemas Tolerantes a Fallos](http://www.arcos.inf.uc3m.es/~stf/)
 
 * Ingeniería Informática:
   * [Desarrollo de Aplicaciones Distribuidas](http://www.arcos.inf.uc3m.es/~dad/)
