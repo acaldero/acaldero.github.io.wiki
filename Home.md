@@ -1,52 +1,52 @@
 
 # Contactar
 
-Alejandro Calderón Mateos  
-Profesor Titular  
-[Área de Arquitectura y Tecnología de los Computadores](https://www.inf.uc3m.es/component/comprofiler/userprofile/acaldero)  
+Alejandro Calderón Mateos
+Profesor Titular
+[Área de Arquitectura y Tecnología de los Computadores](https://www.inf.uc3m.es/component/comprofiler/userprofile/acaldero)
   
-Tel:    **+34 91 624 9497**                             
+Tel:    **+34 91 624 9497**
 E-mail: **acaldero &#64; inf.uc3m.es**
   
-[Universidad Carlos III de Madrid](http://www.uc3m.es)  [(clean-cookies)](https://sso.uc3m.es/limpiar/)  
-Avda. de La Universidad **30**                           
-**28911** Leganés, Madrid                                
+[Universidad Carlos III de Madrid](http://www.uc3m.es)  [(clean-uc3m-cookies)](https://sso.uc3m.es/limpiar/)
+Avda. de La Universidad **30**
+**28911** Leganés, Madrid
 
 
 # Docencia
 
 ## Tutorías
 
-| Despacho | Lunes | Martes | Miércoles | Jueves | Viernes           |  
-|----------|-------|--------|-----------|--------|-------------------|  
-| 2.2B17   |       |        |           |        | 16:00 a 18:00 (*) |  
+| Despacho | Lunes | Martes | Miércoles | Jueves | Viernes           |
+|----------|-------|--------|-----------|--------|-------------------|
+| 2.2B17   |       |        |           |        | 16:00 a 18:00 (*) |
 
 `(*) Las tutorias precisan de confirmación previa a través de correo electrónico.`
 
 ## Asignaturas
 
-Impartición de distintas asignaturas en distintas titulaciones: [material disponible](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales).  
-Disponible el material bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/) (materiales ajenos sujetos a otras posibles licencias).  
+Impartición de distintas asignaturas en distintas titulaciones: [material disponible](https://github.com/acaldero/slides/).
+Disponible el material bajo licencia [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/) (materiales ajenos sujetos a otras posibles licencias).
 
 * Grado en Ingeniería Informática:
-  * [Diseño de Sistemas Operativos](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
-  * [Sistemas Operativos](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
-  * [Estructura de Computadores](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
+  * [Diseño de Sistemas Operativos](https://github.com/acaldero/slides/)
+  * [Sistemas Operativos](https://github.com/acaldero/slides/)
+  * [Estructura de Computadores](https://github.com/acaldero/slides/)
 * Máster en Ciencia y Tecnología Informática:
-  * [Diseño de sistemas distribuidos](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
+  * [Diseño de sistemas distribuidos](https://github.com/acaldero/slides/)
 * Métodos Analíticos para Datos Masivos: Big Data / Master in Big Data Analytics:
-  * [Fundamentals of Big Data Software and Hardware Technologies](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
+  * [Fundamentals of Big Data Software and Hardware Technologies](https://github.com/acaldero/slides/)
 * Ingeniería Técnica en Informática de Gestión:
-  * [Estructura de Computadores](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
-  * [Sistemas Tolerantes a Fallos](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
+  * [Estructura de Computadores](https://github.com/acaldero/slides/)
+  * [Sistemas Tolerantes a Fallos](https://github.com/acaldero/slides/)
 * Ingeniería Informática:
-  * [Desarrollo de Aplicaciones Distribuidas](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-Materiales)
+  * [Desarrollo de Aplicaciones Distribuidas](https://github.com/acaldero/slides/)
 
 ## Trabajos y proyectos
 
 Respecto a la oferta de trabajos dirigidos y/o proyectos fin de carrera y/o trabajos fin de grado:
 * Se ofertan distintos tipos, aunque también el alumno puede proponer temas que sean de su interés.
-* La lista de los trabajos que oferto están en el **[tablón de los PFC/TFG de la UC3M](https://aplicaciones.uc3m.es/pfc/LoginAction.do)** 
+* La lista de los trabajos que oferto están en el **[tablón de los PFC/TFG de la UC3M](https://www.uc3m.es/ss/Satellite/SecretariaVirtual/es/TextoMixta/1371210936260/Trabajo_de_Fin_de_Grado#adjudicaciontablon)**
 * IMPORTANTE: Si después de 6 meses no hay conocimiento del progreso del proyecto/trabajo asignado, se entenderá que ha sido abandonado.
 
 [Algunas recomendaciones sobre trabajos dirigidos, proyectos fin de carrera y trabajos fin de grado.](https://github.com/acaldero/acaldero.github.io/wiki/Docencia:-TFG-PFC)
